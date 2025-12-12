@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+
+}
+.flex{
+    display: flex;
+}
+
+/* ESTILO CABECALHO */
+
+header{
+    padding: 40px 4%;
+}
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header nav a{
+    color: rgb(129, 129, 129);
+    font-size: 20px;
+    padding: 0 40px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+ header img{
+    width: 80px;
+    height: 80px;
+}
+header .botao button{
+    background-color: rgb(185, 25, 14);
+    padding: 10px 40%;
+    border-radius: 30px;
+    border: 0;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* ESTILO TOPO */
+
+section.topo-site {
+    padding: 100px 4%;
+}
+
+section.topo-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo-site h1 {
+    color: rgb(185, 25, 14);
+    font-size: 50px;
+    line-height: 40px;
+}
+.topo-site p{
+    color: grey;
+    font-size: 25px;
+}
+.topo-site img{
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+}
+
+/* ESTILO SOBRE */
+
+section.sobre{
+    padding: 110px 4%;
+}
+section.sobre .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+ h2{
+    color: rgb(185, 25, 14);
+    font-size: 50px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 70px 4%;
+    
+}
+.sobre img{
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+}
+ h3{
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    color: gray;
+    font-size: 25px;
+}
+.sobre h3 span{
+    display: block;
+    color: rgb(185, 25, 14);
+}
+
+/* ESTILO HABILIDADES */
+
+section.habilidades{
+    padding: 100px 4%;
+
+}
+section.habilidades .flex{
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+    
+}
+
+.habilidades img{
+    width: 70px;
+    height: 70px;
+  border-radius: 120px;
+}
+.img-lista{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+}
+
+/* ESTILO experiencias */
+
+section.experiencias{
+    padding: 100px 4%;
+}
+section.experiencias .flex{
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+}
+
+.lista-experiencia img{
+    width: 200px;
+    height: 200px;
+}
+.img-experiencia{
+ 
+    padding: 30px;
+}
+.lista-experiencia p{
+    justify-content: center;
+    align-items: center;
+
+}
+h4{
+    color: white;
+    font-size: 20px;
+    color: rgb(185, 25, 14) ;
+}
+
+/* ESTILO CONTATO */
+
+section.contato{
+    padding: 100px 4%;
+}
+h3 span{
+    color:rgb(185, 25, 14) ;
+    display: block;
+}
+form{
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+form input, textarea{
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background-color: rgb(39, 39, 39);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: 15px;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 400px;
+}
+.txt-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+textarea{
+    resize: none;
+}
+form .form-botao input{
+    color: black;
+    background-color:rgb(185, 25, 14) ;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+/* ESTILO RODAPE */
+footer{
+    padding: 40px 4%;
+
+}
+footer .flex{
+    justify-content: space-between;
+}
+footer .rodape{
+    padding: 20px;
+    border-bottom: 2px solid rgb(185, 25, 14);
+}
+footer .txt-footer{
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+.logo-footer img{
+    width: 70px;
+    height: 70px;
+}
+.img-footer img{
+    width: 50px;
+    height: 50px;
+    border-radius: 120px;
+    margin: 0 5px;
+}
